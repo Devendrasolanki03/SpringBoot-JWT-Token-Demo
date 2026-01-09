@@ -12,12 +12,17 @@ public class JwtDemo1Application {
 //    private PasswordEncoder encoder;
 	public static void main(String[] args) {
 		SpringApplication.run(JwtDemo1Application.class, args);
+		System.out.println("this is git testing");
 	}
 
+	
 	// i have used this for password generation for admin...remember in every machiine different code is generated
 //	@PostConstruct
 //	public void generatePassword() {
 //	    System.out.println("ENCODED = " + encoder.encode("dev123"));
 //	}
 //	
+	
+	
+	
 }
